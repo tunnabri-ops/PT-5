@@ -1,0 +1,15 @@
+{
+  "name": "pt-5",
+  "version": "1.0.0",
+  "description": "PT-5 — an embeddable web pet for any site: moods, hunger, energy, levels and a focus timer in one script tag. Zero dependencies.",
+  "main": "src/pet-core.js",
+  "bin": { "pt5": "bin/pt5.js" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/pt5.js demo",
+    "mcp": "node src/mcp-server.js"
+  },
+  "keywords": ["web-pet", "desktop-pet", "widget", "embed", "pomodoro", "mcp", "zero-dependency"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
